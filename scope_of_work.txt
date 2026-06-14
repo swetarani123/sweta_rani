@@ -1,0 +1,17 @@
+Scope of Work
+
+The freelancer will design, develop, test, and deploy a complete web-based detective game that allows players to solve AI-generated mystery cases through investigation, evidence analysis, suspect interrogation, and logical deduction.
+
+The work includes creating a user account system with registration, login, profile management, player statistics, and case history tracking. Develop an AI-powered mystery generation system capable of producing daily crime cases that include crime scenarios, suspects, evidence items, hidden clues, difficulty levels, and predefined solutions.
+
+Implement a chat-based suspect interrogation system that allows players to ask questions and receive AI-generated responses related to the active investigation. Develop an evidence collection system and digital evidence board where players can review discovered evidence, organize clues, and track investigation progress.
+
+Create a final accusation system that allows players to submit a suspect selection and receive success or failure results based on the correct case solution. Implement Easy, Medium, and Hard difficulty levels that affect investigation complexity, clue availability, and overall challenge.
+
+Develop a hint system that provides investigation assistance while tracking hint usage. Implement a user-created case system that allows players to create custom mystery cases containing suspects, evidence, clues, and solutions. Include administrative review and moderation capabilities for user-generated content.
+
+Create multiplayer leaderboards and ranking systems that display player performance, solved cases, and success rates. Implement premium detective case functionality and detective pass support for restricted content access.
+
+Develop an administrative panel that allows authorized users to create, edit, review, publish, and delete mystery cases, manage user accounts, monitor player activity, review leaderboard information, and moderate platform content.
+
+Integrate AI services for mystery case generation and suspect conversations. Configure database storage for user accounts, investigation progress, evidence data, leaderboard information, and case management. Deliver a fully functional deployed web application along with frontend source code, backend source code, database setup files, deployment documentation, and setup instructions.

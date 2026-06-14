@@ -1,0 +1,48 @@
+Project Overview
+
+Project Name
+
+AI Detective Agency – Web-Based Mystery Solving Game
+
+
+Purpose
+
+Develop a browser-based detective game where players investigate AI-generated crime mysteries by gathering evidence, interrogating suspects, connecting clues, and submitting final accusations. The platform is designed to provide engaging mystery-solving experiences through AI-powered storytelling, daily cases, player progression, and competitive rankings.
+
+
+Target Audience
+
+- Mystery and detective game enthusiasts
+- Puzzle and deduction game players
+- Casual online gamers
+- Competitive leaderboard participants
+- Story-driven game players
+- Users interested in AI-powered interactive experiences
+
+
+Summary
+
+AI Detective Agency is an online detective investigation platform where players solve crime cases generated through AI-assisted systems. Each mystery includes a crime scenario, suspects, evidence, clues, and a correct solution. Players investigate cases by reviewing evidence, questioning AI suspects, organizing information on a digital evidence board, and making final accusations. The platform supports daily mystery cases, difficulty levels, player profiles, leaderboards, hints, premium content, and user-created cases to provide long-term engagement and replayability.
+
+
+Key Features
+
+- AI-generated daily mystery cases
+- Chat-based suspect interrogation
+- Evidence collection system
+- Hidden clue discovery
+- Digital evidence board
+- Final accusation submission
+- Case solution validation
+- User accounts and profiles
+- Multiplayer rankings and leaderboards
+- Easy, Medium, and Hard difficulty levels
+- User-created case system
+- Hint system
+- Premium detective cases
+- Detective pass support
+- Admin panel for case and user management
+- Frontend and backend architecture
+- Database integration
+- AI integration for case generation and suspect conversations
+- Deployment-ready web application

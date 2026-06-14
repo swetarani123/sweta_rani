@@ -1,0 +1,101 @@
+AI Detective Agency - Web-Based Mystery Solving Game - Rubrics
+
+01. The application allows users to create an account.
+
+02. The application allows registered users to log in.
+
+03. The application stores user profile information.
+
+04. The application generates at least one daily mystery case.
+
+05. Each mystery case contains a crime scenario.
+
+06. Each mystery case contains at least two suspects.
+
+07. Each mystery case contains evidence items.
+
+08. Each mystery case contains hidden clues.
+
+09. Each mystery case contains a predefined correct solution.
+
+10. Players can access available mystery cases.
+
+11. Players can initiate conversations with suspects.
+
+12. The suspect interrogation system accepts player questions.
+
+13. The suspect interrogation system returns responses to player questions.
+
+14. Suspect conversations are associated with the active mystery case.
+
+15. Players can collect evidence during an investigation.
+
+16. Collected evidence is stored for later review.
+
+17. Players can view collected evidence after collection.
+
+18. The application provides a digital evidence board.
+
+19. The evidence board displays collected evidence items.
+
+20. The evidence board displays discovered clues.
+
+21. Players can submit a final accusation.
+
+22. The final accusation includes a suspect selection.
+
+23. The application validates the submitted accusation against the case solution.
+
+24. The application displays a success result for a correct accusation.
+
+25. The application displays a failure result for an incorrect accusation.
+
+26. The application records the outcome of completed investigations.
+
+27. The application includes an Easy difficulty level.
+
+28. The application includes a Medium difficulty level.
+
+29. The application includes a Hard difficulty level.
+
+30. The application provides a hint system.
+
+31. Players can request hints during a case.
+
+32. The application records hint usage.
+
+33. The application includes a user-created case system.
+
+34. Users can create custom mystery cases.
+
+35. The application includes a leaderboard.
+
+36. The leaderboard displays player rankings.
+
+37. The application includes premium detective cases.
+
+38. The application restricts premium cases to authorized users.
+
+39. The application includes an admin panel.
+
+40. The admin panel allows administrators to manage mystery cases.
+
+41. The admin panel allows administrators to manage user accounts.
+
+42. The admin panel allows administrators to review user-created cases.
+
+43. The application includes a detective pass feature.
+
+44. Authorized users can access detective pass content.
+
+45. The leaderboard displays player success rates.
+
+46. The leaderboard displays solved case counts.
+
+47. The admin panel displays player activity information.
+
+48. The application generates mystery cases using an AI system.
+
+49. The user profile displays completed case information.
+
+50. Submitted files do not include real API keys, private tokens, passwords, or secret credentials.
